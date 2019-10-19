@@ -1,1 +1,3 @@
-Welcome to the tkch_batch_fbx_export wiki!
+既知の不具合
+
+・FBXファイルを出力する時に、既にファイルがあるかどうかの確認をせずに上書きしている。
